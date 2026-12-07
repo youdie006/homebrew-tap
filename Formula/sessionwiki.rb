@@ -1,22 +1,22 @@
 class Sessionwiki < Formula
   desc "Find, search, and resume every AI coding session on your machine"
   homepage "https://github.com/youdie006/sessionwiki"
-  version "0.34.30"
+  version "0.34.31"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/youdie006/sessionwiki/releases/download/v0.34.30/sessionwiki-v0.34.30-aarch64-apple-darwin.tar.gz"
-      sha256 "0f3ae280464fa703467215244e7a4b4423ecfd7065ac9d0958562f00bf6aaf59"
+      url "https://github.com/youdie006/sessionwiki/releases/download/v0.34.31/sessionwiki-v0.34.31-aarch64-apple-darwin.tar.gz"
+      sha256 "2ab6c7c6227285fd49225d9dc4daa61fe006393250f96071b9f0aa94af9930a4"
     else
-      url "https://github.com/youdie006/sessionwiki/releases/download/v0.34.30/sessionwiki-v0.34.30-x86_64-apple-darwin.tar.gz"
-      sha256 "7dae3a23a197a2fead4caee02100cdee025f626dba41d29ce1efd72d92ef225b"
+      url "https://github.com/youdie006/sessionwiki/releases/download/v0.34.31/sessionwiki-v0.34.31-x86_64-apple-darwin.tar.gz"
+      sha256 "284de916ae409640cbbaa962985adc192325bddb39d1b6010afcf27a29833849"
     end
   end
 
   on_linux do
-    url "https://github.com/youdie006/sessionwiki/releases/download/v0.34.30/sessionwiki-v0.34.30-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "b8c7f0ba2dd18250d0f1b53314d1c64d7c74a0ddc021c5105848d39d837ffe7e"
+    url "https://github.com/youdie006/sessionwiki/releases/download/v0.34.31/sessionwiki-v0.34.31-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "9cc3fc4ea6bf5d4bfcf575cba5641f9fa5ab06038368e93c13c957b99e72c162"
   end
 
   def install
@@ -24,6 +24,6 @@ class Sessionwiki < Formula
   end
 
   test do
-    assert_match "sessionwiki 0.34.30", shell_output("#{bin}/sessionwiki --version")
+    assert_match "sessionwiki 0.34.31", shell_output("#{bin}/sessionwiki --version")
   end
 end
