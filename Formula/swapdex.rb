@@ -1,24 +1,24 @@
 class Swapdex < Formula
   desc "Switch between multiple Claude Code, Codex, Gemini, and Antigravity login accounts, locally and safely"
   homepage "https://github.com/youdie006/swapdex"
-  version "0.167.55"
+  version "0.167.56"
   license "MIT"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/youdie006/swapdex/releases/download/v0.167.55/swapdex-aarch64-apple-darwin.tar.gz"
-      sha256 "43c4ebf234844f165eb560c00e8bb0288e3d1a32ab53af256986b9281508994a"
+      url "https://github.com/youdie006/swapdex/releases/download/v0.167.56/swapdex-aarch64-apple-darwin.tar.gz"
+      sha256 "9989a1026e2a81cac758b98d0b7f799649c564b7b445d926066cd8ea8e8a6b51"
     else
-      url "https://github.com/youdie006/swapdex/releases/download/v0.167.55/swapdex-x86_64-apple-darwin.tar.gz"
-      sha256 "1e6ddd22c07fa78313889c8958092aba49492a0d6589689c171b7cbf0520fca6"
+      url "https://github.com/youdie006/swapdex/releases/download/v0.167.56/swapdex-x86_64-apple-darwin.tar.gz"
+      sha256 "9081a50323e3f158f6fd2026b975b377629ccddbb857b08af5ac652c9db4776e"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/youdie006/swapdex/releases/download/v0.167.55/swapdex-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f8cc9b788b91ba28fb85224777c3237927627f545ab942783f586bea724d4097"
+      url "https://github.com/youdie006/swapdex/releases/download/v0.167.56/swapdex-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5a34072bfd5f395ecab97647619a43ca10f8b5a337aaa233cea9df6329706e1b"
     else
-      url "https://github.com/youdie006/swapdex/releases/download/v0.167.55/swapdex-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f5a0a275103baf6967ba282de4b6be1f611f4fcb97f2fb6d4fb6fdb70ff2e78d"
+      url "https://github.com/youdie006/swapdex/releases/download/v0.167.56/swapdex-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cbf65e10bd1a2dd4b0ac12df446ebf46e9e4b63dc70b24ac793b1349ce56044f"
     end
   end
   def install
@@ -28,6 +28,6 @@ class Swapdex < Formula
     man1.install "swapdex.1"
   end
   test do
-    assert_match "swapdex 0.167.55", shell_output("#{bin}/swapdex --version")
+    assert_match "swapdex 0.167.56", shell_output("#{bin}/swapdex --version")
   end
 end
